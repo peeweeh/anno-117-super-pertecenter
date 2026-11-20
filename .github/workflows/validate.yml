@@ -20,6 +20,11 @@ jobs:
       run: |
         echo "Found XML files:"
         find data -name "*.xml" -type f
+
+    - name: Install XML validation tools
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install --yes --no-install-recommends libxml2-utils
         
     - name: ✅ Validate XML syntax
       run: |
