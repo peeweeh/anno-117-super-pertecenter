@@ -11,7 +11,7 @@
     "English": "Pentecenter Trade Booster"
   },
   "Description": {
-    "English": "Buffs the civilian Pentecenter (GUID 37222) and Nile ship (GUID 154038) for trade throughput and survivability: cargo slots 9, base speed 30, module slots 2, health 4000, build time 10s. Other ships remain vanilla."
+    "English": "Buffs the civilian Pentecenter (GUID 37222) and Epholkion (Nile Skiff, GUID 154038) for trade throughput and survivability: cargo slots 9, base speed 30, module slots 2, health 4000, build time 10s. Other ships remain vanilla."
   },
   "Category": {
     "English": "Gameplay"

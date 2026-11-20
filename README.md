@@ -9,7 +9,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/peeweeh/anno-117-super-pertecenter?style=social)](https://github.com/peeweeh/anno-117-super-pertecenter)
 
 ## 📖 Overview
-This mod buffs the civilian **Pentecenter** (GUID 37222) and the **Nile ship** (GUID 154038) as fast, durable trade vessels. Other ships remain untouched.
+This mod buffs the civilian **Pentecenter** (GUID 37222) and **Epholkion (Nile Skiff)** (GUID 154038) as fast, durable trade vessels. Other ships remain untouched.
 
 ## 🚢 Current Stats (Both Target Ships)
 - 📦 **Cargo Slots:** 9 (high throughput)

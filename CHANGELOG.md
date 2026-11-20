@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
-- Added Nile ship (GUID 154038) to the same cargo, speed, module, health, and build-time upgrades as the Pentecenter.
+- Added Epholkion (Nile Skiff, GUID 154038) to the same cargo, speed, module, health, and build-time upgrades as the Pentecenter.
 
 ## [1.1.1] - 2025-12-20
 

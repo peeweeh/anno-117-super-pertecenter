@@ -4,7 +4,7 @@
 
 ## Release Checklist (when shipping a new version)
 1) Bump `Version` in modinfo.json; update README badge + Latest Release summary.
-2) Sync docs to `data/base/config/export/assets.xml` (Pentecenter GUID 37222 and Nile ship GUID 154038 share cargo 9, speed 30.0, accel/dec 3/3, rotation 50, slots 2, health 4000, and build time 10s).
+2) Sync docs to `data/base/config/export/assets.xml` (Pentecenter GUID 37222 and Epholkion/Nile Skiff GUID 154038 share cargo 9, speed 30.0, accel/dec 3/3, rotation 50, slots 2, health 4000, and build time 10s).
 3) Update CHANGELOG.md with the new entry; keep README to a short highlight + link.
 4) Refresh mod.io block in README (summary, stats, changelog pointer, File to Upload `super-pertecenter-v<version>.zip`).
 5) Package:
