@@ -10,7 +10,7 @@ assignees: ''
 <!-- What feels overpowered, underpowered, or unbalanced? -->
 
 ## 🚢 Affected Ship/Stat
-- **Ship**: Pentecenter (37222)
+- **Ship**: Pentecenter (37222) or Nile ship (154038)
 - **Stat(s)**: (Speed, Cargo, Health, etc.)
 - **Current Value**: 
 - **Suggested Value**: 

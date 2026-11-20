@@ -1,6 +1,6 @@
-# 🚀 GitHub Repository Setup Guide
+# Archived GitHub Setup Guide
 
-This guide helps you publish your **Pentecenter Trade Booster** mod to GitHub.
+> This setup guide predates the current `anno-117-super-pertecenter` repository. The repository and remote already exist. For current release instructions, see [DEVELOPMENT.md](../DEVELOPMENT.md); version tags run the workflow in `.github/workflows/release.yml`.
 
 ## 📋 Pre-Publishing Checklist
 

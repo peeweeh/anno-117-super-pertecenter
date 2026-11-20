@@ -1,4 +1,6 @@
-# 🚀 Quick Start: Publishing to GitHub
+# Archived GitHub Bootstrap Notes
+
+> These notes predate the current `anno-117-super-pertecenter` repository. Do not follow the repository-creation or initial-push steps below. For current release instructions, see [DEVELOPMENT.md](../DEVELOPMENT.md).
 
 ## 📋 5-Minute Setup
 

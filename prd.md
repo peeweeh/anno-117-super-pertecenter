@@ -1,15 +1,15 @@
 # 📋 PRD: Pentecenter Trade Booster
 
 ## 🎯 Goal
-Provide a single focused enhancement to the civilian Pentecenter (GUID 37222) to improve trade route efficiency and survivability without altering other Roman ships.
+Enhance the civilian Pentecenter (GUID 37222) and Nile ship (GUID 154038) for trade route efficiency and survivability without altering other ships.
 
 ## 📦 Scope
-In-scope: Existing Pentecenter properties (cargo, movement, health, build time, modules) already set in `assets.xml`.
-Out-of-scope: Any changes to Trireme (37223), Quinquireme (37224), costs, maintenance, asset pools, or additional new properties.
+In-scope: Cargo, movement, health, build time, and module properties for GUIDs 37222 and 154038, as set in `assets.xml`.
+Out-of-scope: Changes to Trireme (37223), Quinquireme (37224), costs, maintenance, asset pools, or additional ship GUIDs.
 
 ## ⚙️ Current Modified Stats (Retained)
 - 📦 **Cargo Slots:** 9
-- ⚡ **Base Speed:** 24.0 | Accel: 2 | Decel: 1.5 | Rotation: 60
+- ⚡ **Base Speed:** 30.0 | Accel: 3 | Decel: 3 | Rotation: 50
 - 🔧 **Module Slots:** 2
 - ❤️ **Health:** 4000
 - ⏱️ **Build Time:** 10 seconds
@@ -23,12 +23,12 @@ High cargo + extreme speed minimize turnaround time on trade loops. Reinforced h
 - Do not touch other ship GUIDs or broader naval balance.
 
 ## ⚠️ Risks & Mitigations
-- ⚡ **Risk:** Speed 24 may trivialize logistics. **Mitigation:** User may manually lower `<BaseSpeed>` later if desired.
+- ⚡ **Risk:** Speed 30 may trivialize logistics. **Mitigation:** User may manually lower `<BaseSpeed>` later if desired.
 - ❤️ **Risk:** High health could encourage misuse in combat. **Mitigation:** No offensive stat changes; modules limited to 2.
 - ⏱️ **Risk:** Fast build time (10s) could inflate early economy scaling. **Mitigation:** Single ship type only; player discretion.
 
 ## ✅ Testing Checklist
-1. Build a new Pentecenter after enabling mod.
+1. Build a new Pentecenter and Nile ship after enabling the mod.
 2. Verify cargo UI shows 9 slots without layout issues.
 3. Confirm movement speed visually vs vanilla comparison.
 4. Simulate minor combat encounter; ensure durability feels increased.
@@ -45,4 +45,4 @@ High cargo + extreme speed minimize turnaround time on trade loops. Reinforced h
 - Add cost scaling to offset performance.
 
 ## 🏷️ Version
-Reflected in `modinfo.json` as **1.1.0** (scope reduction to only Pentecenter).
+The last released version is **1.1.1**. The Nile ship target is documented under Unreleased in `CHANGELOG.md`.

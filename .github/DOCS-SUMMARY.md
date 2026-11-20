@@ -1,4 +1,6 @@
-# 📦 Project Documentation Summary
+# Historical Documentation Inventory
+
+> This inventory describes an earlier project layout. The current repository is `anno-117-super-pertecenter`; use the root [README.md](../README.md) and [DEVELOPMENT.md](../DEVELOPMENT.md) for current information.
 
 ## 🎯 What You Have Now
 

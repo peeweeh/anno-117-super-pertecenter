@@ -37,7 +37,7 @@ Have an idea? Open a feature request with:
 
 ### File Organization
 ```
-super-ships/
+anno-117-super-pertecenter/
 ├── data/base/config/export/  # All XML modifications
 ├── plans/                     # Planning documents (not in published mod)
 ├── .github/                   # GitHub-specific files
@@ -98,7 +98,7 @@ Any other relevant information
 
 ## 🚫 What We Won't Accept
 
-- Changes to ships other than Pentecenter (out of scope for this mod)
+- Changes to ships other than Pentecenter (37222) and Nile ship (154038) (out of scope for this mod)
 - Unbalanced modifications without clear rationale
 - Untested code or XML
 - Changes that require new games (`RequiresNewGame: true`)

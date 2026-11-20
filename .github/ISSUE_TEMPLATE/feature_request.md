@@ -18,6 +18,7 @@ assignees: ''
 ## 🚢 Affected Ships/Components
 <!-- Which ships or game components would this affect? -->
 - [ ] Pentecenter (37222)
+- [ ] Nile ship (154038)
 - [ ] Other: 
 
 ## ⚖️ Balance Considerations
@@ -30,7 +31,7 @@ assignees: ''
 <!-- Any other information, mockups, or examples -->
 
 ## ✅ Checklist
-- [ ] This feature aligns with the mod's scope (Pentecenter focus)
+- [ ] This feature aligns with the mod's scope (Pentecenter and Nile ship)
 - [ ] I have checked existing feature requests
 - [ ] I understand this may require community discussion
 - [ ] I'm willing to test this feature if implemented

@@ -9,9 +9,9 @@
 [![GitHub stars](https://img.shields.io/github/stars/peeweeh/anno-117-super-pertecenter?style=social)](https://github.com/peeweeh/anno-117-super-pertecenter)
 
 ## 📖 Overview
-This mod focuses exclusively on buffing the civilian **Pentecenter** (GUID 37222) to excel as a fast, durable trade shuttle. Other Roman ships remain untouched (vanilla stats).
+This mod buffs the civilian **Pentecenter** (GUID 37222) and the **Nile ship** (GUID 154038) as fast, durable trade vessels. Other ships remain untouched.
 
-## 🚢 Current Pentecenter Stats (Modified)
+## 🚢 Current Stats (Both Target Ships)
 - 📦 **Cargo Slots:** 9 (high throughput)
 - ⚡ **Base Speed:** 30.0 (extreme speed for rapid route cycling)
 - 🔄 **Acceleration:** 3 / **Deceleration:** 3
@@ -24,10 +24,10 @@ These values are intentionally powerful for trade convenience. If performance fe
 
 ## 📥 Installation
 1. 📂 Locate your Anno 117 mods folder: `Documents/Anno 117/mods/`
-2. 📋 Copy the entire `super-ships` folder into the mods directory
+2. 📋 Copy the `super-pertecenter` folder into the mods directory
 3. 🎮 Launch Anno 117
 4. ✅ Ensure the mod is active in the Mod Manager (if present)
-5. 🚢 Build new Pentecenters (existing ships keep old stats)
+5. 🚢 Build a new Pentecenter or Nile ship (existing ships keep old stats)
 
 ## 🔒 Unchanged Content
 - ⚓ **Trireme** (37223): Vanilla
@@ -52,10 +52,10 @@ super-pertecenter/
 - 🔒 No changes to costs, upkeep, or other ships to minimize side effects.
 
 ## 🔧 Adjusting Values (Optional)
-Edit `assets.xml` and change properties under the single `<ModOp>` blocks for GUID 37222. Example: lower `<BaseSpeed>` or `<SlotCount>` for a more balanced experience.
+Edit `assets.xml` and change properties under the `<ModOp>` blocks for GUIDs 37222 and 154038. Example: lower `<BaseSpeed>` or `<SlotCount>` for a more balanced experience.
 
 ## 🔍 Troubleshooting
-- ❌ **No effect?** Ensure you built a new Pentecenter after enabling the mod.
+- ❌ **No effect?** Ensure you built a new Pentecenter or Nile ship after enabling the mod.
 - ⚠️ **XML error?** Validate closing tags and GUID quotes.
 - 🔥 **Overpowered feel?** Reduce speed to 6–8 and health to ~1500.
 
@@ -103,6 +103,7 @@ Special thanks to the Anno modding community for tools and support.
 ---
 
 ## 📝 Changelog
+- Unreleased: Added the Nile ship (GUID 154038) to the same trade and survivability upgrades.
 - Latest: **1.1.1 (2025-12-20)** – Speed text corrected to 30.0; docs/workflow updated.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
@@ -112,7 +113,7 @@ When uploading to mod.io, use these details:
 
 **Name:** Pentecenter Trade Booster
 
-**Summary:** Supercharged Pentecenter for rapid trade routes - 9 cargo slots, speed 30, health 4000, 10s build time
+**Summary:** Supercharged Pentecenter and Nile ship for rapid trade routes - 9 cargo slots, speed 30, health 4000, 10s build time
 
 **Description:**
 ```html
@@ -121,9 +122,9 @@ When uploading to mod.io, use these details:
 
 <hr />
 
-<p>Supercharge your <strong>Pentecenter</strong> trade ships for maximum efficiency! This mod buffs only the civilian Pentecenter (GUID 37222) - all other ships remain vanilla.</p>
+<p>Supercharge your <strong>Pentecenter</strong> (GUID 37222) and <strong>Nile ship</strong> (GUID 154038) for faster, more durable trade routes. Other ships remain vanilla.</p>
 
-<h3>🚢 PENTECENTER STATS</h3>
+<h3>🚢 SHARED SHIP STATS</h3>
 
 <ul>
 <li><strong>📦 Cargo Slots: 9</strong> - Massive trade capacity for efficient routes</li>
@@ -141,7 +142,7 @@ When uploading to mod.io, use these details:
 <li>Eliminates waiting for slow trade ships</li>
 <li>Durable enough to survive incidental attacks</li>
 <li>Quick to build when you need more capacity</li>
-<li>Only affects Pentecenter - Trireme and Quinquireme stay vanilla</li>
+<li>Only affects Pentecenter and Nile ship - Trireme and Quinquireme stay vanilla</li>
 <li>Save Compatible - Drop it in anytime</li>
 <li>Mod Compatible - Clean ModOps, no conflicts</li>
 </ul>
@@ -158,7 +159,7 @@ When uploading to mod.io, use these details:
 <p>Just enable the mod and watch your trade routes fly! ⚡🚢</p>
 ```
 
-**Tags:** ships, trade, pentecenter, overpowered, quality-of-life, naval, economy
+**Tags:** ships, trade, pentecenter, nile, overpowered, quality-of-life, naval, economy
 
 **Maturity Rating:** Everyone
 
