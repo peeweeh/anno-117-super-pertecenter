@@ -1,8 +1,8 @@
 {
   "Anno": 8,
   "ModID": "super-pertecenter-mod",
-  "Version": "1.1.1",
-  "Difficulty": "unchanged",
+  "Version": "1.2.0",
+  "Difficulty": "cheat",
   "GameSetup": {
     "RequiresNewGame": false,
     "SafeToRemove": true

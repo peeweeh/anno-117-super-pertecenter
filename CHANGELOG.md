@@ -7,10 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [Unreleased]
+## [1.2.0] - 2026-12-11
 
 ### Added
 - Added Epholkion (Nile Skiff, GUID 154038) to the same cargo, speed, module, health, and build-time upgrades as the Pentecenter.
+
+### Fixed
+- Documentation now states the vanilla values (cargo 3, speed 4.77, health 500, build time 300 s) instead of rough estimates, and no longer claims faster turning (rotation speed is 50, vanilla 75 Pentecenter / 60 Nile ship).
 
 ## [1.1.1] - 2025-12-20
 
