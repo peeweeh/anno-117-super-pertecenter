@@ -3,16 +3,16 @@
   
   <!-- ================================================================
       PENTECONTER (37222) + EPHOLKION (NILE SKIFF, GUID 154038)
-       Base (approx): 2 module slots, ~4 cargo slots, speed ~3.0
+       Vanilla: 2 module slots (Pentecenter), 3 cargo slots, speed 4.77, health 500, build time 300 s
        Buff Focus: Trade throughput + survival if attacked
        ================================================================ -->
 
-  <!-- Cargo: Increased from ~4 to 9 slots for high trade capacity -->
+  <!-- Cargo: Increased from 3 to 9 slots for high trade capacity -->
   <ModOp Type="merge" GUID='37222,154038' Path="/Values/ItemContainer">
     <SlotCount>9</SlotCount>
   </ModOp>
 
-  <!-- Speed: Extreme boost (base ~3.0 -> 24.0). High value retained as provided. -->
+  <!-- Speed: Extreme boost (vanilla 4.77 -> 30.0). High value retained as provided. -->
   <ModOp Type="merge" GUID='37222,154038' Path="/Values/Movement">
     <BaseSpeed>30.0</BaseSpeed>
     <Acceleration>3</Acceleration>

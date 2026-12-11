@@ -1,7 +1,7 @@
 # ⚓ Pentecenter Trade Booster
 ### Anno 117: Pax Romana Mod
 
-[![Version](https://img.shields.io/badge/version-1.1.1-blue.svg)](https://github.com/peeweeh/anno-117-super-pertecenter/releases)
+[![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](https://github.com/peeweeh/anno-117-super-pertecenter/releases)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-orange.svg)](https://www.anno-union.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
@@ -12,13 +12,13 @@
 This mod buffs the civilian **Pentecenter** (GUID 37222) and **Epholkion (Nile Skiff)** (GUID 154038) as fast, durable trade vessels. Other ships remain untouched.
 
 ## 🚢 Current Stats (Both Target Ships)
-- 📦 **Cargo Slots:** 9 (high throughput)
-- ⚡ **Base Speed:** 30.0 (extreme speed for rapid route cycling)
-- 🔄 **Acceleration:** 3 / **Deceleration:** 3
-- 🔃 **Rotation Speed:** 50 (agile turns)
+- 📦 **Cargo Slots:** 9 (vanilla 3)
+- ⚡ **Base Speed:** 30.0 (vanilla 4.77)
+- 🔄 **Acceleration:** 3 / **Deceleration:** 3 (vanilla 1 / 2)
+- 🔃 **Rotation Speed:** 50 (vanilla 75 Pentecenter, 60 Nile ship)
 - 🔧 **Module Slots:** 2 (standard customization retained)
-- ❤️ **Health:** 4000 (reinforced to survive incidental attacks)
-- ⏱️ **Build Time:** 10 seconds (rapid deployment)
+- ❤️ **Health:** 4000 (vanilla 500)
+- ⏱️ **Build Time:** 10 seconds (vanilla 300)
 
 These values are intentionally powerful for trade convenience. If performance feels unbalanced in your playthrough, you may manually lower speed or cargo in `assets.xml`.
 
@@ -77,6 +77,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
 **Latest Release:**
+- **v1.2.0** (2026-12-11): Added the Nile ship (Epholkion, GUID 154038) to the same upgrades; stat docs now list vanilla values.
 - **v1.1.1** (2025-12-20): Speed stat corrected to 30.0 in description; workflow tweaks.
 - **v1.1.0** (2025-11-20): Scope reduced to Pentecenter only; metadata updated.
 - **v1.0.0** (2025-11-16): Original multi-ship enhancement (deprecated).
@@ -103,8 +104,7 @@ Special thanks to the Anno modding community for tools and support.
 ---
 
 ## 📝 Changelog
-- Unreleased: Added the Nile ship (GUID 154038) to the same trade and survivability upgrades.
-- Latest: **1.1.1 (2025-12-20)** – Speed text corrected to 30.0; docs/workflow updated.
+- Latest: **1.2.0 (2026-12-11)** – Added the Nile ship (GUID 154038) to the same trade and survivability upgrades.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📝 mod.io Submission Guide
@@ -128,11 +128,11 @@ When uploading to mod.io, use these details:
 
 <ul>
 <li><strong>📦 Cargo Slots: 9</strong> - Massive trade capacity for efficient routes</li>
-<li><strong>⚡ Speed: 30.0</strong> - Lightning-fast route cycling (was ~3.0)</li>
+<li><strong>⚡ Speed: 30.0</strong> - Lightning-fast route cycling (vanilla 4.77)</li>
 <li><strong>❤️ Health: 4000</strong> - Survive pirate encounters while trading</li>
 <li><strong>⏱️ Build Time: 10 seconds</strong> - Rapid fleet deployment</li>
 <li><strong>🔧 Module Slots: 2</strong> - Standard customization options</li>
-<li><strong>🔄 Enhanced Handling</strong> - Better acceleration, deceleration, and turning</li>
+<li><strong>🔄 Handling</strong> - Acceleration 3 and deceleration 3 (vanilla 1 and 2)</li>
 </ul>
 
 <h3>✨ WHY THIS MOD ROCKS</h3>
@@ -163,9 +163,14 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-pertecenter-v1.1.1.zip` (from GitHub Releases)
+**File to Upload:** `super-pertecenter-v1.2.0.zip` (from GitHub Releases)
 
-**Changelog:** See [CHANGELOG.md](CHANGELOG.md).
+**Changelog:**
+```
+## [1.2.0] - 2026-12-11
+- Added the Nile ship (Epholkion, GUID 154038) to the same cargo, speed, module, health, and build-time upgrades as the Pentecenter
+- Stat descriptions now list the vanilla values
+```
 
 ---
 

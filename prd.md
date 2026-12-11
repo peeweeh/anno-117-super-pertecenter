@@ -45,4 +45,4 @@ High cargo + extreme speed minimize turnaround time on trade loops. Reinforced h
 - Add cost scaling to offset performance.
 
 ## 🏷️ Version
-The last released version is **1.1.1**. The Nile ship target is documented under Unreleased in `CHANGELOG.md`.
+The current version is **1.2.0**, which adds the Nile ship target; see `CHANGELOG.md`.
