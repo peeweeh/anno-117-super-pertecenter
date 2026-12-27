@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Changed
+- Removed the 4000 health override; both ships use vanilla health again.
+
 ## [1.2.0] - 2026-12-11
 
 ### Added

@@ -25,11 +25,6 @@
     <MaximumModificationCount>2</MaximumModificationCount>
   </ModOp>
 
-  <!-- Health: Increased for survivability (target 4000) -->
-  <ModOp Type="merge" GUID='37222,154038' Path="/Values/Health">
-    <BaseHealth>4000</BaseHealth>
-  </ModOp>
-
   <!-- Build Time: Reduced to 10 seconds to rapidly field traders -->
   <ModOp Type="merge" GUID='37222,154038' Path="/Values/Craftable">
     <CraftingTime>10000</CraftingTime>

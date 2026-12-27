@@ -17,7 +17,7 @@ This mod buffs the civilian **Pentecenter** (GUID 37222) and **Epholkion (Nile S
 - 🔄 **Acceleration:** 3 / **Deceleration:** 3 (vanilla 1 / 2)
 - 🔃 **Rotation Speed:** 50 (vanilla 75 Pentecenter, 60 Nile ship)
 - 🔧 **Module Slots:** 2 (standard customization retained)
-- ❤️ **Health:** 4000 (vanilla 500)
+- ❤️ **Health:** vanilla (500)
 - ⏱️ **Build Time:** 10 seconds (vanilla 300)
 
 These values are intentionally powerful for trade convenience. If performance feels unbalanced in your playthrough, you may manually lower speed or cargo in `assets.xml`.
@@ -47,7 +47,7 @@ super-pertecenter/
 
 ## ⚖️ Balance & Notes
 - ⚡ Speed 30.0 is far above normal; retained per original user request.
-- ❤️ High health (4000) ensures survival during trade routes without making the ship offensive.
+- ❤️ Health stays vanilla, so protect trade routes from pirates.
 - ⏱️ Low build time enables quick fleet scaling early.
 - 🔒 No changes to costs, upkeep, or other ships to minimize side effects.
 
@@ -57,7 +57,7 @@ Edit `assets.xml` and change properties under the `<ModOp>` blocks for GUIDs 372
 ## 🔍 Troubleshooting
 - ❌ **No effect?** Ensure you built a new Pentecenter or Nile ship after enabling the mod.
 - ⚠️ **XML error?** Validate closing tags and GUID quotes.
-- 🔥 **Overpowered feel?** Reduce speed to 6–8 and health to ~1500.
+- 🔥 **Overpowered feel?** Reduce speed to 6–8.
 
 For more help, [open an issue](https://github.com/peeweeh/anno-117-super-pertecenter/issues/new/choose) on GitHub.
 
@@ -113,7 +113,7 @@ When uploading to mod.io, use these details:
 
 **Name:** Pentecenter Trade Booster
 
-**Summary:** Supercharged Pentecenter and Nile ship for rapid trade routes - 9 cargo slots, speed 30, health 4000, 10s build time
+**Summary:** Supercharged Pentecenter and Nile ship for rapid trade routes - 9 cargo slots, speed 30, 10s build time
 
 **Description:** paste the contents of [modio.html](modio.html)
 
