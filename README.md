@@ -1,7 +1,7 @@
 # ⚓ Pentecenter Trade Booster
 ### Anno 117: Pax Romana Mod
 
-[![Version](https://img.shields.io/badge/version-1.2.0-blue.svg)](https://github.com/peeweeh/anno-117-super-pertecenter/releases)
+[![Version](https://img.shields.io/badge/version-1.3.0-blue.svg)](https://github.com/peeweeh/anno-117-super-pertecenter/releases)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Anno 117](https://img.shields.io/badge/Anno%20117-Pax%20Romana-orange.svg)](https://www.anno-union.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrfixit027)
@@ -9,7 +9,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/peeweeh/anno-117-super-pertecenter?style=social)](https://github.com/peeweeh/anno-117-super-pertecenter)
 
 ## 📖 Overview
-This mod buffs the civilian **Pentecenter** (GUID 37222) and **Epholkion (Nile Skiff)** (GUID 154038) as fast, durable trade vessels. Other ships remain untouched.
+This mod buffs the civilian **Pentecenter** (GUID 37222) and **Epholkion (Nile Skiff)** (GUID 154038) as fast trade vessels. Other ships remain untouched.
 
 ## 🚢 Current Stats (Both Target Ships)
 - 📦 **Cargo Slots:** 9 (vanilla 3)
@@ -77,6 +77,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 See [CHANGELOG.md](CHANGELOG.md) for detailed version history.
 
 **Latest Release:**
+- **v1.3.0** (2026-12-27): Health is back to vanilla on both ships.
 - **v1.2.0** (2026-12-11): Added the Nile ship (Epholkion, GUID 154038) to the same upgrades; stat docs now list vanilla values.
 - **v1.1.1** (2025-12-20): Speed stat corrected to 30.0 in description; workflow tweaks.
 - **v1.1.0** (2025-11-20): Scope reduced to Pentecenter only; metadata updated.
@@ -104,7 +105,7 @@ Special thanks to the Anno modding community for tools and support.
 ---
 
 ## 📝 Changelog
-- Latest: **1.2.0 (2026-12-11)** – Added the Nile ship (GUID 154038) to the same trade and survivability upgrades.
+- Latest: **1.3.0 (2026-12-27)** – Health is back to vanilla on both ships.
 - Full history: see [CHANGELOG.md](CHANGELOG.md).
 
 ## 📝 mod.io Submission Guide
@@ -121,10 +122,13 @@ When uploading to mod.io, use these details:
 
 **Maturity Rating:** Everyone
 
-**File to Upload:** `super-pertecenter-v1.2.0.zip` (from GitHub Releases)
+**File to Upload:** `super-pertecenter-v1.3.0.zip` (from GitHub Releases)
 
 **Changelog:**
 ```
+## [1.3.0] - 2026-12-27
+- Removed the 4000 health override; both ships use vanilla health again
+
 ## [1.2.0] - 2026-12-11
 - Added the Nile ship (Epholkion, GUID 154038) to the same cargo, speed, module, health, and build-time upgrades as the Pentecenter
 - Stat descriptions now list the vanilla values

@@ -1,7 +1,7 @@
 {
   "Anno": 8,
   "ModID": "super-pertecenter-mod",
-  "Version": "1.2.0",
+  "Version": "1.3.0",
   "Difficulty": "cheat",
   "GameSetup": {
     "RequiresNewGame": false,
@@ -11,7 +11,7 @@
     "English": "Pentecenter Trade Booster"
   },
   "Description": {
-    "English": "Buffs the civilian Pentecenter (GUID 37222) and Epholkion (Nile Skiff, GUID 154038) for trade throughput and survivability: cargo slots 9, base speed 30, module slots 2, vanilla health, build time 10s. Other ships remain vanilla."
+    "English": "Buffs the civilian Pentecenter (GUID 37222) and Epholkion (Nile Skiff, GUID 154038) for trade throughput: cargo slots 9, base speed 30, module slots 2, vanilla health, build time 10s. Other ships remain vanilla."
   },
   "Category": {
     "English": "Gameplay"

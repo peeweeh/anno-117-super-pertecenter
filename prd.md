@@ -45,4 +45,4 @@ High cargo + extreme speed minimize turnaround time on trade loops. Health stays
 - Add cost scaling to offset performance.
 
 ## 🏷️ Version
-The current version is **1.2.0**, which adds the Nile ship target; see `CHANGELOG.md`.
+The current version is **1.3.0**, which restores vanilla ship health; see `CHANGELOG.md`.
