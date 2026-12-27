@@ -124,6 +124,8 @@ When uploading to mod.io, use these details:
 
 **File to Upload:** `super-pertecenter-v1.3.0.zip` (from GitHub Releases)
 
+**Gallery Images:** Upload the banner and `img/modio-sales-1.3.0.jpg` TL;DR card.
+
 **Changelog:**
 ```
 ## [1.3.0] - 2026-12-27
