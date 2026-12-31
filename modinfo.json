@@ -11,9 +11,29 @@
     "English": "Pentecenter Trade Booster"
   },
   "Description": {
-    "English": "Buffs the civilian Pentecenter (GUID 37222) and Epholkion (Nile Skiff, GUID 154038) for trade throughput: cargo slots 9, base speed 30, module slots 2, vanilla health, build time 10s. Other ships remain vanilla."
+    "English": "Buffs the civilian Pentecenter (GUID 37222) and Epholkion (Nile Skiff, GUID 154038) for trade throughput: cargo slots 9, base speed 30, module slots 2, vanilla health, build time 10s.     Other ships remain vanilla.",
+        "German": "Verstärkt die zivile Pentecenter und das Epholkion (Nil-Schiff) für den Handel: 9 Frachtplätze, Grundtempo 30, 2 Modulplätze, normale Lebenspunkte, 10 Sekunden Bauzeit. Andere Schiffe bleiben unverändert.",
+        "French": "Renforce la pentécontère civile et l'épholkion (navire du Nil) pour le commerce : 9 cales, vitesse de base 30, 2 emplacements de module, santé d'origine, construction en 10 s. Les autres navires restent inchangés.",
+        "Spanish": "Mejora la pentecóntera civil y el epholkion (barco del Nilo) para el comercio: 9 huecos de carga, velocidad base 30, 2 huecos de módulo, salud original y construcción en 10 s. El resto de barcos no cambia.",
+        "Italian": "Potenzia la pentecontera civile e l'epholkion (nave del Nilo) per il commercio: 9 stive, velocità base 30, 2 slot modulo, salute originale, costruzione in 10 s. Le altre navi restano invariate.",
+        "Polish": "Wzmacnia cywilną pentekonterę i epholkion (statek nilowy) pod handel: 9 ładowni, prędkość bazowa 30, 2 miejsca na moduły, zwykłe zdrowie, budowa 10 s. Inne statki bez zmian.",
+        "Russian": "Усиливает гражданскую пентеконтеру и эфолкион (нильское судно) для торговли: 9 грузовых мест, базовая скорость 30, 2 слота модулей, обычная прочность, постройка за 10 с. Остальные корабли не меняются.",
+        "Japanese": "民間のペンテコンテルとエフォルキオン（ナイルの船）を交易向けに強化：積荷枠9、基本速度30、モジュール枠2、耐久は元のまま、建造10秒。他の船は変更なし。",
+        "Korean": "민간 펜테콘터와 에폴키온(나일 선박)을 교역용으로 강화: 화물칸 9, 기본 속도 30, 모듈 칸 2, 내구도는 그대로, 건조 10초. 다른 배는 바뀌지 않습니다.",
+        "Chinese": "为贸易强化民用五十桨船和埃福尔基翁（尼罗河船）：9个货位、基础航速30、2个模块槽、耐久保持原样、建造10秒。其他船只不变。",
+        "Taiwanese": "為貿易強化民用五十槳船和埃福爾基翁（尼羅河船）：9個貨位、基礎航速30、2個模組槽、耐久保持原樣、建造10秒。其他船隻不變。"
   },
   "Category": {
-    "English": "Gameplay"
+        "English": "Gameplay",
+        "German": "Spielmechanik",
+        "French": "Gameplay",
+        "Spanish": "Jugabilidad",
+        "Italian": "Gameplay",
+        "Polish": "Rozgrywka",
+        "Russian": "Геймплей",
+        "Japanese": "ゲームプレイ",
+        "Korean": "게임플레이",
+        "Chinese": "玩法",
+        "Taiwanese": "玩法"
   }
 }
