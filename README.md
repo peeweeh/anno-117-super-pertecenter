@@ -114,7 +114,9 @@ When uploading to mod.io, use these details:
 
 **Name:** Pentecenter Trade Booster
 
-**Summary:** Supercharged Pentecenter and Nile ship for rapid trade routes - 9 cargo slots, speed 30, 10s build time
+**Summary:** Your trade ships skipped leg day. Not anymore: Pentecenter and Nile ship get 9 cargo slots, speed 30 and a 10-second build.
+
+**Release notes:** Ships went back to vanilla health. Still absurdly fast, now pleasingly fragile. Pirates send their regards.
 
 **Description:** paste the contents of [modio.html](modio.html)
 
